@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="header_bg">#FF525252</color>
+    <color name="status_bg">#FF383838</color>
+</resources>

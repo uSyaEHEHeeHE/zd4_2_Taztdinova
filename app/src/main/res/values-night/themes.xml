@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.CriminalIntent_Taztdinova" parent="Theme.AppCompat.Light.DarkActionBar">
+        <item name="colorPrimary">@color/header_bg</item>
+        <item name="colorPrimaryDark">@color/status_bg</item>
+        <item name="colorAccent">@color/header_bg</item>
+    </style>
+</resources>

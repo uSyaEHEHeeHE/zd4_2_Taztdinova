@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">CriminalIntent</string>
+    <string name="crime_title_label">Title</string>
+    <string name="crime_title_hint">Enter a title for the crime.</string>
+    <string name="crime_details_label">Details</string>
+    <string name="crime_solved_label">Solved</string>
+    <string name="crime_category_title">Категория</string>
+    <string name="crime_suspect_text">Choose Suspect</string>
+    <string name="crime_call_text">Call Suspect</string>
+    <string name="crime_report_text">Send Crime Report</string>
+    <string name="crime_list_button">Показать список</string>
+    <string name="crime_report">%1$s! The crime was discovered on %2$s. %3$s, and %4$s. Категория: %5$s</string>
+    <string name="crime_report_solved">The case is solved</string>
+    <string name="crime_report_unsolved">The case is not solved</string>
+    <string name="crime_report_no_suspect">there is no suspect</string>
+    <string name="crime_report_suspect">the suspect is %s</string>
+    <string name="crime_report_subject">CriminalIntent</string>
+    <string name="send_report">Send crime</string>
+    <string name="user_info_header">Данные выбранного контакта</string>
+    <string name="saved_list_header">Список записей</string>
+    <string name="add_record_button">Добавить запись</string>
+    <string name="responsible_footer">Ответственное лицо: Тазтдинова Ю.И.</string>
+    <string name="msg_enter_title">Укажите название преступления</string>
+    <string name="msg_pick_suspect">Выберите подозреваемого</string>
+    <string name="msg_no_phone">Номер телефона не найден</string>
+    <string name="msg_letter_mismatch">Категория \"%1$s\" доступна только для контактов на буквы %2$s</string>
+    <string name="msg_permission_needed">Нет доступа к контактам для чтения номера</string>
+</resources>
